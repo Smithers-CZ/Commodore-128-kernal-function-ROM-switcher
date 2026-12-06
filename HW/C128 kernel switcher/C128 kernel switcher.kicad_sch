@@ -1,0 +1,157 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1436bb2f-c67d-46f5-9ae3-d5f03296d317")
+	(paper "A3")
+	(title_block
+		(title "Kernal switcher for C128")
+		(date "2026-05-04")
+		(rev "2.0")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20.32 17.78)
+		(size 78.74 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1a239f21-8636-44aa-8251-16e349c25b08")
+		(property "Sheetname" "IC in Commodore"
+			(at 20.32 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 20.32 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C128 kernel switcher"
+				(path "/1436bb2f-c67d-46f5-9ae3-d5f03296d317"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.88 17.78)
+		(size 58.42 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a3d948f8-9ec0-4122-b6ef-2b008638b680")
+		(property "Sheetname" "V2.0 changes"
+			(at 182.88 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "V2 změny.kicad_sch"
+			(at 182.88 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C128 kernel switcher"
+				(path "/1436bb2f-c67d-46f5-9ae3-d5f03296d317"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 17.78)
+		(size 74.93 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "efd328ce-c995-4aa1-ab19-3ee77592443c")
+		(property "Sheetname" "Optocoupler converter"
+			(at 104.14 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "level converters_sch.kicad_sch"
+			(at 104.14 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C128 kernel switcher"
+				(path "/1436bb2f-c67d-46f5-9ae3-d5f03296d317"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

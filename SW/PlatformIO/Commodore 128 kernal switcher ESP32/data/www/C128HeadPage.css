@@ -1,0 +1,258 @@
+@font-face {
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+	font-weight: normal;
+}
+
+body {
+	font-size: 100%;
+	color: #000;
+	/* Note that borders that do not have an explicit color will take on this color declaration */
+	margin: 0;
+	padding: 0;
+	font-family: PetMe64;
+	src: url(Petme64.ttf); /* pouze pro klasický web */  
+	vertical-align: middle;
+}
+
+p {
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+	vertical-align: middle;
+}
+
+
+img {
+	width: 800;
+	height: 600;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	z-index: -1;
+}
+
+.t1 {
+	width: 350px;
+	height: 100px;
+	position: absolute;
+	left: 435px;
+	top: 10px;
+	text-align: left;
+	background-color: white;
+	border: 4px solid;
+	color: black;
+	border-spacing: 3px;
+  }
+
+  .t2 {
+	width: 350px;
+	height: 183px;
+	position: absolute;
+	left: 435px;
+	top: 122px;
+	text-align: left;
+	background-color: white;
+	border: 4px solid;
+	color: black;
+	border-spacing: 3px;
+  }
+
+  .t3 {
+	width: 350px;
+	height: 183px;
+	position: absolute;
+	left: 435px;
+	top: 328px;
+	text-align: left;
+	background-color: white;
+	border: 4px solid;
+	color: black;
+	border-spacing: 3px;
+  }
+  th, td {
+	text-align: left;
+  }
+
+  .td0 {
+	border: none;
+  }
+  
+  .td1 {
+	width: 18px;
+	background-color: red;
+	border: 2 px solid;
+  }
+
+  .td2 {
+	width: 18px;
+	background-color: green;
+	border: 2 px solid;
+  }
+
+  .td3 {
+	width: 18px;
+	background-color: blue;
+	border: 2 px solid;
+  }
+
+  .td4 {
+	width: 18px;
+	background-color: magenta;
+	border: 2 px solid;
+  }
+
+  .td5 {
+	width: 18px;
+	background-color: yellow;
+	border: 2 px solid;
+  }
+  .td6 {
+	width: 18px;
+	background-color: cyan;
+	border: 2 px solid;
+  }
+  .td7 {
+	width: 18px;
+	background-color: lightgray;
+	border: 2 px solid;
+  }
+  .td8 {
+	width: 18px;
+	background-color: black;
+	border: 2 px solid;
+  }
+
+  btn {
+	width: 320;
+	height: 18;
+	position: relative;
+	left: 465px;
+	top: 20px;
+	background-color: #acacac;
+	border: 2px solid;
+	color: black;
+	padding-top: 1;
+	text-align: left;
+	
+	text-decoration: none;
+	display: inline-block;
+	border-radius: 4px;
+	font-size: 70%;
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+}
+
+.btn1 {
+	width: 305;
+	height: 12;
+	background-color: #acacac;
+	border: 2px solid;
+	color: black;
+	padding-top: 2px;
+	padding-top: 2px;
+	text-align: left;
+	vertical-align: middle;
+	text-decoration: none;
+	display: inline-block;
+	border-radius: 4px;
+	font-size: 70%;
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+}
+
+.btn1:hover {
+	color: white;
+	background-color: #383838;
+}
+
+.buttonOK {
+	left: 560px;
+	top: 540px;
+	width: 100;
+	height: 50;
+	text-align: center;
+	position: absolute;
+	background-color: #acacac;
+	border: 2px solid;
+	color: black;
+	border-radius: 4px;
+	font-size: 100%;
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+}
+
+
+.buttonOK:hover {
+	color: white;
+	background-color: #383838;
+}
+
+.rt {
+	display: in-lines;
+	width: 292;
+	height: 18;
+	position: fixed;
+	width: 0;	
+}
+
+label {
+	height: 18;
+	background-color: #acacac;
+	border: 2px solid;
+	color: black;
+	padding-top: 1px;
+	padding-bottom: 1px;
+	padding-left: 3px;
+	text-align: left;
+	vertical-align: middle;
+	border-radius: 4px;
+	font-size: 70%;
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+}
+
+.rt:hover {
+	color: white;
+	background-color: #383838;
+}
+
+.rt:focus + label {
+	color: black;
+	background-color: greenyellow;
+}
+
+.rt:checked + label {
+    color: black;
+	background-color: greenyellow;
+    border-color: red;
+}
+
+.U36 {
+	width: 94px;
+	height: 186px;
+	opacity: .3;
+	position: absolute;
+	left: 140px;
+	top: 68px;
+	background-color: red;
+}
+
+.U35 {
+	width: 94px;
+	height: 186px;
+	opacity: .3;
+	position: absolute;
+	left: 251px;
+	top: 68px;
+	background-color: blue;
+}
+
+.U32 {
+	width: 94px;
+	height: 186px;
+	opacity: .3;
+	position: absolute;
+	left: 29px;
+	top: 325px;
+	background-color: magenta;
+}

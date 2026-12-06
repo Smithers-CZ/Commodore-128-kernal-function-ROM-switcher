@@ -1,0 +1,7576 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\_SynologyDrive\\KiCad\\_Kicad Projects\\C128 + U36 kernal switcher\\C128 + U36 kernal switcher.kicad_sch")
+		(date "2026-05-03T18:29:59")
+		(tool "Eeschema 10.0.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Kernal switcher for C128")
+				(company)
+				(rev "1.0")
+				(date "2025-03-29")
+				(source "C128 kernel switcher.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/IC do commodore/")
+			(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			(title_block
+				(title "Kernal switcher for C128")
+				(company)
+				(rev "1.0")
+				(date "2025-03-29")
+				(source "untitled.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/Level converters/")
+			(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			(title_block
+				(title "Kernal switcher for C128")
+				(company)
+				(rev "1.0")
+				(date "2025-03-29")
+				(source "level converters_sch.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "J1")
+			(value "Komunikace C128")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Horizontal")
+			(description "Generic connector, single row, 01x07, script generated")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x07, script generated")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x07_Pin")
+				(description "Generic connector, single row, 01x07, script generated")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "c25454a7-b3ca-4c21-ab36-bd1ebf51d05d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "LED indikace")
+			(footprint "Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical")
+			(description "Generic connector, single row, 01x04, script generated")
+			(fields
+				(field
+					(name "Footprint") "Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x04_Pin")
+				(description "Generic connector, single row, 01x04, script generated")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "0efd7a62-c4cd-4c85-bfde-9f5e5d9c1297")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LVL1")
+			(value "~")
+			(footprint "Jarda_soucastky:Level shifter 8 CH")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:Level shifter 8 CH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "Level_shifter_8_channel")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "619a7495-567e-470d-bfab-b6831aa9cced")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "MCU1")
+			(value "~")
+			(footprint "Jarda_soucastky:esp32-devkitc-38pin-espwroom32")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:esp32-devkitc-38pin-espwroom32")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "esp_32_devkitC_38_pin")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "8780bab5-1560-45c2-9184-d115565fe624")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "52094151-d207-4c6d-a97c-4d6f4b547c4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "MCP23017_SP")
+			(footprint "Package_DIP:DIP-28_W7.62mm")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf")
+			(description "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W7.62mm")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf")
+				(field
+					(name "Description") "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28")
+			)
+			(libsource
+				(lib "Interface_Expansion")
+				(part "MCP23017_SP")
+				(description "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "I2C parallel port expander")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W7.62mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "108d733f-cf8f-439b-b81a-1b04f30f6dfe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U32")
+			(value "27C010")
+			(footprint "Package_DIP:DIP-32_W15.24mm_Socket_LongPads")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0321.pdf")
+			(description "OTP EPROM 1 MiBit (128 Ki x 8 Bit)")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-32_W15.24mm_Socket_LongPads")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0321.pdf")
+				(field
+					(name "Description") "OTP EPROM 1 MiBit (128 Ki x 8 Bit)")
+			)
+			(libsource
+				(lib "Memory_EPROM")
+				(part "27C010")
+				(description "OTP EPROM 1 MiBit (128 Ki x 8 Bit)")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 1MiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm* PLCC*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "f48aedf5-f780-4815-82e9-9ce2ca51ec1b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U32_piny1")
+			(value "27C512")
+			(footprint "Jarda_soucastky:DIP-28_W15.24mm_piny")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+			(description "OTP EPROM 512 KiBit")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:DIP-28_W15.24mm_piny")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+				(field
+					(name "Description") "OTP EPROM 512 KiBit")
+			)
+			(libsource
+				(lib "Memory_EPROM")
+				(part "27C512")
+				(description "OTP EPROM 512 KiBit")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 512KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "d02381aa-34b2-4ac3-b3e3-ea5af586d88a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U33")
+			(value "23128")
+			(footprint "Package_DIP:DIP-28_W15.24mm")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W15.24mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "23128")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 256 KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "17f7a91e-4e81-4308-bc26-64a6705829d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U33_piny1")
+			(value "23128")
+			(footprint "Jarda_soucastky:DIP-28_W15.24mm_piny")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:DIP-28_W15.24mm_piny")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "23128")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 256 KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "00aa4349-5b31-474e-b38b-31734fd5766f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U34")
+			(value "23128")
+			(footprint "Package_DIP:DIP-28_W15.24mm")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W15.24mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "23128")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 256 KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "93aa6bb4-39aa-4cf7-8af7-a889c9768fa1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U34_piny1")
+			(value "23128")
+			(footprint "Jarda_soucastky:DIP-28_W15.24mm_piny")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:DIP-28_W15.24mm_piny")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "23128")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 256 KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "88f7c1aa-8eb2-4e9d-880d-a2e688ca107d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U35")
+			(value "27C512")
+			(footprint "Package_DIP:DIP-28_W15.24mm")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+			(description "OTP EPROM 512 KiBit")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W15.24mm")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+				(field
+					(name "Description") "OTP EPROM 512 KiBit")
+			)
+			(libsource
+				(lib "Memory_EPROM")
+				(part "27C512")
+				(description "OTP EPROM 512 KiBit")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 512KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "b7a21a31-affc-4eef-8e8e-e6116d882534")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U35_piny1")
+			(value "27C512")
+			(footprint "Jarda_soucastky:DIP-28_W15.24mm_piny")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+			(description "OTP EPROM 512 KiBit")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:DIP-28_W15.24mm_piny")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+				(field
+					(name "Description") "OTP EPROM 512 KiBit")
+			)
+			(libsource
+				(lib "Memory_EPROM")
+				(part "27C512")
+				(description "OTP EPROM 512 KiBit")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 512KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "3ec22ae3-7d6c-494f-94cc-2ef82e54e3fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U36")
+			(value "27C020")
+			(footprint "Package_DIP:DIP-32_W15.24mm_Socket_LongPads")
+			(datasheet "http://ww1.microchip.com/downloads/en/devicedoc/doc0570.pdf")
+			(description "OTP EPROM 2 MiBit (256 Ki x 8 Bit)")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-32_W15.24mm_Socket_LongPads")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/devicedoc/doc0570.pdf")
+				(field
+					(name "Description") "OTP EPROM 2 MiBit (256 Ki x 8 Bit)")
+			)
+			(libsource
+				(lib "Memory_EPROM")
+				(part "27C020")
+				(description "OTP EPROM 2 MiBit (256 Ki x 8 Bit)")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 2MiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm* PLCC*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "8100bdf7-13cc-4c78-9f85-0d000cabb68f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U36_piny1")
+			(value "23128")
+			(footprint "Jarda_soucastky:DIP-28_W15.24mm_piny")
+			(fields
+				(field
+					(name "Footprint") "Jarda_soucastky:DIP-28_W15.24mm_piny")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "23128")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IC do commodore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "untitled.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "OTP EPROM 256 KiBit")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W15.24mm*")
+			)
+			(sheetpath
+				(names "/IC do commodore/")
+				(tstamps "/1a239f21-8636-44aa-8251-16e349c25b08/")
+			)
+			(tstamps "be629962-ca30-4b2b-ab07-196fc69b8e19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "4k7")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "a0960c58-d312-4713-8a63-2e324bfba334")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "2k2")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "8c4a1c2f-7eb3-469a-a583-1dbdbc14ab92")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "180R")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "f4507ee1-ae79-4ec1-a7df-ea4bcae1a9d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "4k7")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "7c9d6b69-44ce-4a1a-8fa4-c3ccfa53ec38")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "4k7")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "96394e0f-aef7-4fde-b12f-ae18dfd5514d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "330R")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "8e2cab31-f368-46bf-a90c-129a799d7a1c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "180R")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "f5463c47-5d4f-4c4a-a0f9-9282a2ca2300")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "180R")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "015d74e6-ee3a-4b38-bb30-14f48826da3b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "KB846")
+			(footprint "Package_DIP:DIP-16_W7.62mm_LongPads")
+			(description "Optocoupler")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm_LongPads")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Optocoupler")
+			)
+			(libsource
+				(lib "Jarda_soucastky")
+				(part "KB846")
+				(description "Optocoupler")
+			)
+			(property
+				(name "Sheetname")
+				(value "Level converters")
+			)
+			(property
+				(name "Sheetfile")
+				(value "level converters_sch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "NPN DC opto")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOP*4.4x2.6mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/Level converters/")
+				(tstamps "/efd328ce-c995-4aa1-ab19-3ee77592443c/")
+			)
+			(tstamps "4c26e47b-6e21-4c5d-af5b-0cb084c9fdec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x04_Pin")
+			(description "Generic connector, single row, 01x04, script generated")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04_Pin")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x07_Pin")
+			(description "Generic connector, single row, 01x07, script generated")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x07_Pin")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x07, script generated")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Interface_Expansion")
+			(part "MCP23017_SP")
+			(description "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28")
+			(docs "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf")
+			(footprints
+				(fp "DIP*W7.62mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MCP23017_SP")
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W7.62mm")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf")
+				(field
+					(name "Description") "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GPB0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "GPB1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "GPB2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GPB3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "GPB4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "GPB5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "GPB6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "GPB7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "12")
+					(name "SCK")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "15")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "~{RESET}")
+					(type "input")
+				)
+				(pin
+					(num "19")
+					(name "INTB")
+					(type "tri_state")
+				)
+				(pin
+					(num "20")
+					(name "INTA")
+					(type "tri_state")
+				)
+				(pin
+					(num "21")
+					(name "GPA0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "GPA1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "GPA2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "GPA3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "GPA4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "GPA5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "GPA6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "GPA7")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Jarda_soucastky")
+			(part "23128")
+			(footprints
+				(fp "DIP*W15.24mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "23128")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VPP")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "A12")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "A7")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "A6")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "A5")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A4")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "A3")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "D0")
+					(type "tri_state")
+				)
+				(pin
+					(num "12")
+					(name "D1")
+					(type "tri_state")
+				)
+				(pin
+					(num "13")
+					(name "D2")
+					(type "tri_state")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "15")
+					(name "D3")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "D4")
+					(type "tri_state")
+				)
+				(pin
+					(num "17")
+					(name "D5")
+					(type "tri_state")
+				)
+				(pin
+					(num "18")
+					(name "D6")
+					(type "tri_state")
+				)
+				(pin
+					(num "19")
+					(name "D7")
+					(type "tri_state")
+				)
+				(pin
+					(num "20")
+					(name "~{CE}")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "A10")
+					(type "input")
+				)
+				(pin
+					(num "22")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "A11")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "A9")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "A8")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "A13")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "A14")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Jarda_soucastky")
+			(part "KB846")
+			(description "Optocoupler")
+			(footprints
+				(fp "SOP*4.4x2.6mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "KB846")
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm_LongPads")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Optocoupler")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Jarda_soucastky")
+			(part "Level_shifter_8_channel")
+			(fields
+				(field
+					(name "Reference") "LVL")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Jarda_soucastky:Level shifter 8 CH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "LV1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "LV2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "LV3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "LV4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "LV")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "LV5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "LV6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "LV7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "LV8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "HV1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "HV2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "HV3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "HV4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "HV")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "HV5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "HV6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "HV7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "HV8")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Jarda_soucastky")
+			(part "esp_32_devkitC_38_pin")
+			(fields
+				(field
+					(name "Reference") "MCU")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Jarda_soucastky:esp32-devkitc-38pin-espwroom32")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "RESET/EN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "GPIO36/ADC0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GPIO39/ADC3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "GPIO34/ADC6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "GPIO35/ADC7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "GPIO32/ADC4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "GPIO33/ADC5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "GPIO25/ADC18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "GPIO26/ADC19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "GPIO27/ADC17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "GPIO14/ADC16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "GPIO12/ADC15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "15")
+					(name "GPIO13/ADC14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "GPIO9/RX1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "GPIO10/TX1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "GPIO11/FLASH_CMD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "Vin_5V")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "GPIO6/FLASH_CK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "GPIO7/FLASH_D0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "GPIO8/FLASD_D1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "GPIO15/ADC13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "GPIO2/ADC12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "GPIO0/ADC11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "GPIO4/ADC10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "GPIO16/RX2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "GPIO17/TX2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "GPIO5/VSPI_SS")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "GPIO18/VSPI_SCK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "GPIO19/VSPI_MISO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "33")
+					(name "GPIO21/I2C_SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "GPIO3/RX0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "GPIO1/TX0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "GPIO22/I2C_SCL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "GPIO23/VSPI_MOSI")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Memory_EPROM")
+			(part "27C010")
+			(description "OTP EPROM 1 MiBit (128 Ki x 8 Bit)")
+			(docs "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0321.pdf")
+			(footprints
+				(fp "DIP*W15.24mm*")
+				(fp "PLCC*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "27C010")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0321.pdf")
+				(field
+					(name "Description") "OTP EPROM 1 MiBit (128 Ki x 8 Bit)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VPP")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "A16")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "A15")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "A12")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "A7")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A6")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "A5")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "A4")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "A3")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "D0")
+					(type "tri_state")
+				)
+				(pin
+					(num "14")
+					(name "D1")
+					(type "tri_state")
+				)
+				(pin
+					(num "15")
+					(name "D2")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "D3")
+					(type "tri_state")
+				)
+				(pin
+					(num "18")
+					(name "D4")
+					(type "tri_state")
+				)
+				(pin
+					(num "19")
+					(name "D5")
+					(type "tri_state")
+				)
+				(pin
+					(num "20")
+					(name "D6")
+					(type "tri_state")
+				)
+				(pin
+					(num "21")
+					(name "D7")
+					(type "tri_state")
+				)
+				(pin
+					(num "22")
+					(name "~{CE}")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "A10")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "A11")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "A9")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "A8")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "A13")
+					(type "input")
+				)
+				(pin
+					(num "29")
+					(name "A14")
+					(type "input")
+				)
+				(pin
+					(num "31")
+					(name "~{PGM}")
+					(type "input")
+				)
+				(pin
+					(num "32")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Memory_EPROM")
+			(part "27C020")
+			(description "OTP EPROM 2 MiBit (256 Ki x 8 Bit)")
+			(docs "http://ww1.microchip.com/downloads/en/devicedoc/doc0570.pdf")
+			(footprints
+				(fp "DIP*W15.24mm*")
+				(fp "PLCC*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "27C020")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/devicedoc/doc0570.pdf")
+				(field
+					(name "Description") "OTP EPROM 2 MiBit (256 Ki x 8 Bit)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VPP")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "A16")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "A15")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "A12")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "A7")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A6")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "A5")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "A4")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "A3")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "D0")
+					(type "tri_state")
+				)
+				(pin
+					(num "14")
+					(name "D1")
+					(type "tri_state")
+				)
+				(pin
+					(num "15")
+					(name "D2")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "D3")
+					(type "tri_state")
+				)
+				(pin
+					(num "18")
+					(name "D4")
+					(type "tri_state")
+				)
+				(pin
+					(num "19")
+					(name "D5")
+					(type "tri_state")
+				)
+				(pin
+					(num "20")
+					(name "D6")
+					(type "tri_state")
+				)
+				(pin
+					(num "21")
+					(name "D7")
+					(type "tri_state")
+				)
+				(pin
+					(num "22")
+					(name "~{CE}")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "A10")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "A11")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "A9")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "A8")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "A13")
+					(type "input")
+				)
+				(pin
+					(num "29")
+					(name "A14")
+					(type "input")
+				)
+				(pin
+					(num "30")
+					(name "A17")
+					(type "input")
+				)
+				(pin
+					(num "31")
+					(name "~{PGM}")
+					(type "input")
+				)
+				(pin
+					(num "32")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Memory_EPROM")
+			(part "27C512")
+			(description "OTP EPROM 512 KiBit")
+			(docs "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+			(footprints
+				(fp "DIP*W15.24mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "27C512")
+				(field
+					(name "Footprint") "Package_DIP:DIP-28_W15.24mm")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf")
+				(field
+					(name "Description") "OTP EPROM 512 KiBit")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A15")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "A12")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "A7")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "A6")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "A5")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A4")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "A3")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "D0")
+					(type "tri_state")
+				)
+				(pin
+					(num "12")
+					(name "D1")
+					(type "tri_state")
+				)
+				(pin
+					(num "13")
+					(name "D2")
+					(type "tri_state")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "15")
+					(name "D3")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "D4")
+					(type "tri_state")
+				)
+				(pin
+					(num "17")
+					(name "D5")
+					(type "tri_state")
+				)
+				(pin
+					(num "18")
+					(name "D6")
+					(type "tri_state")
+				)
+				(pin
+					(num "19")
+					(name "D7")
+					(type "tri_state")
+				)
+				(pin
+					(num "20")
+					(name "~{CE}")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "A10")
+					(type "input")
+				)
+				(pin
+					(num "22")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "A11")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "A9")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "A8")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "A13")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "A14")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Interface_Expansion")
+			(uri "${KICAD10_SYMBOL_DIR}/Interface_Expansion.kicad_sym")
+		)
+		(library
+			(logical "Jarda_soucastky")
+			(uri "D:/_SynologyDrive/_Kicad knihovny/Jarda_soucastky.kicad_sym")
+		)
+		(library
+			(logical "Memory_EPROM")
+			(uri "${KICAD10_SYMBOL_DIR}/Memory_EPROM.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/IC do commodore/2A0")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "12")
+				(pinfunction "A0_12")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "/IC do commodore/2A1")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "11")
+				(pinfunction "A1_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "/IC do commodore/2A2")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "10")
+				(pinfunction "A2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "/IC do commodore/2A3")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "9")
+				(pinfunction "A3_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "/IC do commodore/2A4")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "8")
+				(pinfunction "A4_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/IC do commodore/2A5")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "7")
+				(pinfunction "A5_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/IC do commodore/2A6")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "6")
+				(pinfunction "A6_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "8")
+			(name "/IC do commodore/2A7")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "5")
+				(pinfunction "A7_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "9")
+			(name "/IC do commodore/2A8")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "27")
+				(pinfunction "A8_27")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "/IC do commodore/2A9")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "26")
+				(pinfunction "A9_26")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/IC do commodore/2A10")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "23")
+				(pinfunction "A10_23")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/IC do commodore/2A11")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "25")
+				(pinfunction "A11_25")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "13")
+			(name "/IC do commodore/2A12")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "4")
+				(pinfunction "A12_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "14")
+			(name "/IC do commodore/2A13")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "28")
+				(pinfunction "A13_28")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "/IC do commodore/2CE")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "22")
+				(pinfunction "~{CE}_22")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "/IC do commodore/2D0")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "13")
+				(pinfunction "D0_13")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "17")
+			(name "/IC do commodore/2D1")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "14")
+				(pinfunction "D1_14")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "18")
+			(name "/IC do commodore/2D2")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "15")
+				(pinfunction "D2_15")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "19")
+			(name "/IC do commodore/2D3")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "17")
+				(pinfunction "D3_17")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "20")
+			(name "/IC do commodore/2D4")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "18")
+				(pinfunction "D4_18")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "21")
+			(name "/IC do commodore/2D5")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "19")
+				(pinfunction "D5_19")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "22")
+			(name "/IC do commodore/2D6")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "20")
+				(pinfunction "D6_20")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "23")
+			(name "/IC do commodore/2D7")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "21")
+				(pinfunction "D7_21")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "24")
+			(name "/IC do commodore/2OE")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "24")
+				(pinfunction "~{OE}_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "/IC do commodore/3A0")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
+			(name "/IC do commodore/3A1")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "27")
+			(name "/IC do commodore/3A2")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "28")
+			(name "/IC do commodore/3A3")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "/IC do commodore/3A4")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "/IC do commodore/3A5")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "31")
+			(name "/IC do commodore/3A6")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "32")
+			(name "/IC do commodore/3A7")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "33")
+			(name "/IC do commodore/3A8")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "34")
+			(name "/IC do commodore/3A9")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "35")
+			(name "/IC do commodore/3A10")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "36")
+			(name "/IC do commodore/3A11")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "37")
+			(name "/IC do commodore/3A12")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "38")
+			(name "/IC do commodore/3A13")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "39")
+			(name "/IC do commodore/3A14")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "40")
+			(name "/IC do commodore/3CE")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "41")
+			(name "/IC do commodore/3D0")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "42")
+			(name "/IC do commodore/3D1")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "43")
+			(name "/IC do commodore/3D2")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "44")
+			(name "/IC do commodore/3D3")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "45")
+			(name "/IC do commodore/3D4")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "46")
+			(name "/IC do commodore/3D5")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "47")
+			(name "/IC do commodore/3D6")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "48")
+			(name "/IC do commodore/3D7")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "49")
+			(name "/IC do commodore/3OE")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "50")
+			(name "/IC do commodore/3VPP")
+			(class "Default")
+			(node
+				(ref "U33")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "51")
+			(name "/IC do commodore/4A0")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "52")
+			(name "/IC do commodore/4A1")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "53")
+			(name "/IC do commodore/4A2")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "54")
+			(name "/IC do commodore/4A3")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "55")
+			(name "/IC do commodore/4A4")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "56")
+			(name "/IC do commodore/4A5")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "57")
+			(name "/IC do commodore/4A6")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "58")
+			(name "/IC do commodore/4A7")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "59")
+			(name "/IC do commodore/4A8")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "60")
+			(name "/IC do commodore/4A9")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "61")
+			(name "/IC do commodore/4A10")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "62")
+			(name "/IC do commodore/4A11")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "63")
+			(name "/IC do commodore/4A12")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "64")
+			(name "/IC do commodore/4A13")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "65")
+			(name "/IC do commodore/4A14")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "66")
+			(name "/IC do commodore/4CE")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "67")
+			(name "/IC do commodore/4D0")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "68")
+			(name "/IC do commodore/4D1")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "69")
+			(name "/IC do commodore/4D2")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "70")
+			(name "/IC do commodore/4D3")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "71")
+			(name "/IC do commodore/4D4")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "72")
+			(name "/IC do commodore/4D5")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "73")
+			(name "/IC do commodore/4D6")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "74")
+			(name "/IC do commodore/4D7")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "75")
+			(name "/IC do commodore/4OE")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "76")
+			(name "/IC do commodore/4VPP")
+			(class "Default")
+			(node
+				(ref "U34")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "77")
+			(name "/IC do commodore/5A0")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "78")
+			(name "/IC do commodore/5A1")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "79")
+			(name "/IC do commodore/5A2")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "80")
+			(name "/IC do commodore/5A3")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "81")
+			(name "/IC do commodore/5A4")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "82")
+			(name "/IC do commodore/5A5")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "83")
+			(name "/IC do commodore/5A6")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "84")
+			(name "/IC do commodore/5A7")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "85")
+			(name "/IC do commodore/5A8")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "86")
+			(name "/IC do commodore/5A9")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "87")
+			(name "/IC do commodore/5A10")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "88")
+			(name "/IC do commodore/5A11")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "89")
+			(name "/IC do commodore/5A12")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "90")
+			(name "/IC do commodore/5A13")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "91")
+			(name "/IC do commodore/5CE")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "92")
+			(name "/IC do commodore/5D0")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "93")
+			(name "/IC do commodore/5D1")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "94")
+			(name "/IC do commodore/5D2")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "95")
+			(name "/IC do commodore/5D3")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "96")
+			(name "/IC do commodore/5D4")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "97")
+			(name "/IC do commodore/5D5")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "98")
+			(name "/IC do commodore/5D6")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "99")
+			(name "/IC do commodore/5D7")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "100")
+			(name "/IC do commodore/5OE")
+			(class "Default")
+			(node
+				(ref "U35")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "101")
+			(name "/IC do commodore/6A0")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "12")
+				(pinfunction "A0_12")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "10")
+				(pinfunction "A0_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "102")
+			(name "/IC do commodore/6A1")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "11")
+				(pinfunction "A1_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "9")
+				(pinfunction "A1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "103")
+			(name "/IC do commodore/6A2")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "10")
+				(pinfunction "A2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "8")
+				(pinfunction "A2_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "104")
+			(name "/IC do commodore/6A3")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "9")
+				(pinfunction "A3_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "7")
+				(pinfunction "A3_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "105")
+			(name "/IC do commodore/6A4")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "8")
+				(pinfunction "A4_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "106")
+			(name "/IC do commodore/6A5")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "7")
+				(pinfunction "A5_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "5")
+				(pinfunction "A5_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "107")
+			(name "/IC do commodore/6A6")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "6")
+				(pinfunction "A6_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "4")
+				(pinfunction "A6_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "108")
+			(name "/IC do commodore/6A7")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "5")
+				(pinfunction "A7_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "3")
+				(pinfunction "A7_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "109")
+			(name "/IC do commodore/6A8")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "27")
+				(pinfunction "A8_27")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "25")
+				(pinfunction "A8_25")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "110")
+			(name "/IC do commodore/6A9")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "26")
+				(pinfunction "A9_26")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "24")
+				(pinfunction "A9_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "111")
+			(name "/IC do commodore/6A10")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "23")
+				(pinfunction "A10_23")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "21")
+				(pinfunction "A10_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "112")
+			(name "/IC do commodore/6A11")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "25")
+				(pinfunction "A11_25")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "23")
+				(pinfunction "A11_23")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "113")
+			(name "/IC do commodore/6A12")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "4")
+				(pinfunction "A12_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "2")
+				(pinfunction "A12_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "114")
+			(name "/IC do commodore/6A13")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "28")
+				(pinfunction "A13_28")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "26")
+				(pinfunction "A13_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "115")
+			(name "/IC do commodore/6A14")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "29")
+				(pinfunction "A14_29")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "116")
+			(name "/IC do commodore/6CE")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "22")
+				(pinfunction "~{CE}_22")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "20")
+				(pinfunction "~{CE}_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "117")
+			(name "/IC do commodore/6D0")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "13")
+				(pinfunction "D0_13")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "11")
+				(pinfunction "D0_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "118")
+			(name "/IC do commodore/6D1")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "14")
+				(pinfunction "D1_14")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "12")
+				(pinfunction "D1_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "119")
+			(name "/IC do commodore/6D2")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "15")
+				(pinfunction "D2_15")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "13")
+				(pinfunction "D2_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "120")
+			(name "/IC do commodore/6D3")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "17")
+				(pinfunction "D3_17")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "15")
+				(pinfunction "D3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "121")
+			(name "/IC do commodore/6D4")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "18")
+				(pinfunction "D4_18")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "16")
+				(pinfunction "D4_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "122")
+			(name "/IC do commodore/6D5")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "19")
+				(pinfunction "D5_19")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "17")
+				(pinfunction "D5_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "123")
+			(name "/IC do commodore/6D6")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "20")
+				(pinfunction "D6_20")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "18")
+				(pinfunction "D6_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "124")
+			(name "/IC do commodore/6D7")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "21")
+				(pinfunction "D7_21")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "19")
+				(pinfunction "D7_19")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "125")
+			(name "/IC do commodore/6OE")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "24")
+				(pinfunction "~{OE}_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "22")
+				(pinfunction "~{OE}_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "126")
+			(name "/IC do commodore/6VPP")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "127")
+			(name "3V3")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "5")
+				(pinfunction "LV_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "MCU1")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "128")
+			(name "ATN_HV")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "13")
+				(pinfunction "HV3_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "129")
+			(name "ATN_LV")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "3")
+				(pinfunction "LV3_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "MCU1")
+				(pin "6")
+				(pinfunction "GPIO35/ADC7_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "130")
+			(name "C64RX_HV_B")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "131")
+			(name "C64RX_HV_C")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "132")
+			(name "C64RX_LV")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "27")
+				(pinfunction "GPIO16/RX2_27")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "133")
+			(name "C64TX_HV_M")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "134")
+			(name "C64TX_LV_M")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "28")
+				(pinfunction "GPIO17/TX2_28")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "135")
+			(name "CLK_HV")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "14")
+				(pinfunction "HV4_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "136")
+			(name "CLK_LV")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "4")
+				(pinfunction "LV4_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "MCU1")
+				(pin "7")
+				(pinfunction "GPIO32/ADC4_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "137")
+			(name "DATA_HV")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "17")
+				(pinfunction "HV5_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "138")
+			(name "DATA_LV")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "7")
+				(pinfunction "LV5_7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "MCU1")
+				(pin "8")
+				(pinfunction "GPIO33/ADC5_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "139")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "LVL1")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "MCU1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "VSS_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "A0_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "A1_16")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "A2_17")
+				(pintype "input")
+			)
+			(node
+				(ref "U32")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U33")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U34")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U35")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U36")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "140")
+			(name "Net-(R3-Pad2)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "141")
+			(name "Net-(R6-Pad2)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "142")
+			(name "Net-(R8-Pad2)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "143")
+			(name "Net-(R9-Pad2)")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "144")
+			(name "Net-(U2-~{RESET})")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "~{RESET}_18")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "145")
+			(name "RESET_HV")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "146")
+			(name "RESET_LV")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "29")
+				(pinfunction "GPIO5/VSPI_SS_29")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "147")
+			(name "SCL_HV")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "11")
+				(pinfunction "HV1_11")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "SCK_12")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "148")
+			(name "SCL_LV")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "1")
+				(pinfunction "LV1_1")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "MCU1")
+				(pin "36")
+				(pinfunction "GPIO22/I2C_SCL_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "149")
+			(name "SDA_HV")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "12")
+				(pinfunction "HV2_12")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "SDA_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "150")
+			(name "SDA_LV")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "2")
+				(pinfunction "LV2_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "MCU1")
+				(pin "33")
+				(pinfunction "GPIO21/I2C_SDA_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "151")
+			(name "U32_A14")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "GPA0_21")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U32")
+				(pin "29")
+				(pinfunction "A14_29")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "152")
+			(name "U32_A15")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "22")
+				(pinfunction "GPA1_22")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U32")
+				(pin "3")
+				(pinfunction "A15_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "153")
+			(name "U32_A16")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "23")
+				(pinfunction "GPA2_23")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U32")
+				(pin "2")
+				(pinfunction "A16_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "154")
+			(name "U35_A14")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "24")
+				(pinfunction "GPA3_24")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U35")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "155")
+			(name "U35_A15")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "25")
+				(pinfunction "GPA4_25")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U35")
+				(pin "1")
+				(pinfunction "A15_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "156")
+			(name "U36_A15")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "26")
+				(pinfunction "GPA5_26")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U36")
+				(pin "3")
+				(pinfunction "A15_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "157")
+			(name "U36_A16")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "27")
+				(pinfunction "GPA6_27")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U36")
+				(pin "2")
+				(pinfunction "A16_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "158")
+			(name "U36_A17")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "28")
+				(pinfunction "GPA7_28")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U36")
+				(pin "30")
+				(pinfunction "A17_30")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "159")
+			(name "VCC")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "LVL1")
+				(pin "15")
+				(pinfunction "HV_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "MCU1")
+				(pin "19")
+				(pinfunction "Vin_5V_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "VDD_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U32")
+				(pin "32")
+				(pinfunction "VCC_32")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U32_piny1")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U33")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U33_piny1")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U34")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U34_piny1")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U35")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U35_piny1")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U36")
+				(pin "32")
+				(pinfunction "VCC_32")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U36_piny1")
+				(pin "28")
+				(pinfunction "VCC_28")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "160")
+			(name "unconnected-(LVL1-HV6-Pad18)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "18")
+				(pinfunction "HV6_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "161")
+			(name "unconnected-(LVL1-HV7-Pad19)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "19")
+				(pinfunction "HV7_19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "162")
+			(name "unconnected-(LVL1-HV8-Pad20)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "20")
+				(pinfunction "HV8_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "163")
+			(name "unconnected-(LVL1-LV6-Pad8)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "8")
+				(pinfunction "LV6_8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "164")
+			(name "unconnected-(LVL1-LV7-Pad9)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "9")
+				(pinfunction "LV7_9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "165")
+			(name "unconnected-(LVL1-LV8-Pad10)")
+			(class "Default")
+			(node
+				(ref "LVL1")
+				(pin "10")
+				(pinfunction "LV8_10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "166")
+			(name "unconnected-(MCU1-GND-Pad32)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "32")
+				(pinfunction "GND_32")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "167")
+			(name "unconnected-(MCU1-GND-Pad38)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "38")
+				(pinfunction "GND_38")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "168")
+			(name "unconnected-(MCU1-GPIO0{slash}ADC11-Pad25)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "25")
+				(pinfunction "GPIO0/ADC11_25")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "169")
+			(name "unconnected-(MCU1-GPIO1{slash}TX0-Pad35)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "35")
+				(pinfunction "GPIO1/TX0_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "170")
+			(name "unconnected-(MCU1-GPIO2{slash}ADC12-Pad24)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "24")
+				(pinfunction "GPIO2/ADC12_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "171")
+			(name "unconnected-(MCU1-GPIO3{slash}RX0-Pad34)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "34")
+				(pinfunction "GPIO3/RX0_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "172")
+			(name "unconnected-(MCU1-GPIO4{slash}ADC10-Pad26)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "26")
+				(pinfunction "GPIO4/ADC10_26")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "173")
+			(name "unconnected-(MCU1-GPIO6{slash}FLASH_CK-Pad20)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "20")
+				(pinfunction "GPIO6/FLASH_CK_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "174")
+			(name "unconnected-(MCU1-GPIO7{slash}FLASH_D0-Pad21)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "21")
+				(pinfunction "GPIO7/FLASH_D0_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "175")
+			(name "unconnected-(MCU1-GPIO8{slash}FLASD_D1-Pad22)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "22")
+				(pinfunction "GPIO8/FLASD_D1_22")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "176")
+			(name "unconnected-(MCU1-GPIO9{slash}RX1-Pad16)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "16")
+				(pinfunction "GPIO9/RX1_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "177")
+			(name "unconnected-(MCU1-GPIO10{slash}TX1-Pad17)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "17")
+				(pinfunction "GPIO10/TX1_17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "178")
+			(name "unconnected-(MCU1-GPIO11{slash}FLASH_CMD-Pad18)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "18")
+				(pinfunction "GPIO11/FLASH_CMD_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "179")
+			(name "unconnected-(MCU1-GPIO12{slash}ADC15-Pad13)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "13")
+				(pinfunction "GPIO12/ADC15_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "180")
+			(name "unconnected-(MCU1-GPIO13{slash}ADC14-Pad15)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "15")
+				(pinfunction "GPIO13/ADC14_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "181")
+			(name "unconnected-(MCU1-GPIO14{slash}ADC16-Pad12)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "12")
+				(pinfunction "GPIO14/ADC16_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "182")
+			(name "unconnected-(MCU1-GPIO15{slash}ADC13-Pad23)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "23")
+				(pinfunction "GPIO15/ADC13_23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "183")
+			(name "unconnected-(MCU1-GPIO18{slash}VSPI_SCK-Pad30)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "30")
+				(pinfunction "GPIO18/VSPI_SCK_30")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "184")
+			(name "unconnected-(MCU1-GPIO19{slash}VSPI_MISO-Pad31)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "31")
+				(pinfunction "GPIO19/VSPI_MISO_31")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "185")
+			(name "unconnected-(MCU1-GPIO23{slash}VSPI_MOSI-Pad37)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "37")
+				(pinfunction "GPIO23/VSPI_MOSI_37")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "186")
+			(name "unconnected-(MCU1-GPIO25{slash}ADC18-Pad9)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "9")
+				(pinfunction "GPIO25/ADC18_9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "187")
+			(name "unconnected-(MCU1-GPIO26{slash}ADC19-Pad10)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "10")
+				(pinfunction "GPIO26/ADC19_10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "188")
+			(name "unconnected-(MCU1-GPIO27{slash}ADC17-Pad11)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "11")
+				(pinfunction "GPIO27/ADC17_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "189")
+			(name "unconnected-(MCU1-GPIO34{slash}ADC6-Pad5)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "5")
+				(pinfunction "GPIO34/ADC6_5")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "190")
+			(name "unconnected-(MCU1-GPIO36{slash}ADC0-Pad3)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "3")
+				(pinfunction "GPIO36/ADC0_3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "191")
+			(name "unconnected-(MCU1-GPIO39{slash}ADC3-Pad4)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "4")
+				(pinfunction "GPIO39/ADC3_4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "192")
+			(name "unconnected-(MCU1-RESET{slash}EN-Pad2)")
+			(class "Default")
+			(node
+				(ref "MCU1")
+				(pin "2")
+				(pinfunction "RESET/EN_2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "193")
+			(name "unconnected-(U2-GPB0-Pad1)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "GPB0_1")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "194")
+			(name "unconnected-(U2-GPB1-Pad2)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "GPB1_2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "195")
+			(name "unconnected-(U2-GPB2-Pad3)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "GPB2_3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "196")
+			(name "unconnected-(U2-GPB3-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "GPB3_4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "197")
+			(name "unconnected-(U2-GPB4-Pad5)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "GPB4_5")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "198")
+			(name "unconnected-(U2-GPB5-Pad6)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "GPB5_6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "199")
+			(name "unconnected-(U2-GPB6-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "GPB6_7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "200")
+			(name "unconnected-(U2-GPB7-Pad8)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "GPB7_8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "201")
+			(name "unconnected-(U2-INTA-Pad20)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "INTA_20")
+				(pintype "tri_state+no_connect")
+			)
+		)
+		(net
+			(code "202")
+			(name "unconnected-(U2-INTB-Pad19)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "INTB_19")
+				(pintype "tri_state+no_connect")
+			)
+		)
+		(net
+			(code "203")
+			(name "unconnected-(U2-NC-Pad11)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "NC_11")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "204")
+			(name "unconnected-(U2-NC-Pad14)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "NC_14")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "205")
+			(name "unconnected-(U32-VPP-Pad1)")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "1")
+				(pinfunction "VPP_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "206")
+			(name "unconnected-(U32-~{PGM}-Pad31)")
+			(class "Default")
+			(node
+				(ref "U32")
+				(pin "31")
+				(pinfunction "~{PGM}_31")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "207")
+			(name "unconnected-(U32_piny1-A14-Pad27)")
+			(class "Default")
+			(node
+				(ref "U32_piny1")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "208")
+			(name "unconnected-(U32_piny1-A15-Pad1)")
+			(class "Default")
+			(node
+				(ref "U32_piny1")
+				(pin "1")
+				(pinfunction "A15_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "209")
+			(name "unconnected-(U35_piny1-A14-Pad27)")
+			(class "Default")
+			(node
+				(ref "U35_piny1")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "210")
+			(name "unconnected-(U35_piny1-A15-Pad1)")
+			(class "Default")
+			(node
+				(ref "U35_piny1")
+				(pin "1")
+				(pinfunction "A15_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "211")
+			(name "unconnected-(U36-~{PGM}-Pad31)")
+			(class "Default")
+			(node
+				(ref "U36")
+				(pin "31")
+				(pinfunction "~{PGM}_31")
+				(pintype "input+no_connect")
+			)
+		)
+	)
+)

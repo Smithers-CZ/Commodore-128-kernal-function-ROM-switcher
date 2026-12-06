@@ -1,0 +1,77 @@
+@font-face {
+	font-family: PetMe64;
+	src: url(PetMe64.ttf);
+	font-weight: normal;
+}
+
+body {
+	font-size: 110%;
+	color: #000;
+	/* Note that borders that do not have an explicit color will take on this color declaration */
+	margin: 0;
+	padding: 0;
+	font-family: PetMe64;
+	vertical-align: middle;
+}
+
+p {
+	font-family: PetMe64;
+	vertical-align: middle;
+}
+
+input {
+	font-size: 100%;
+	font-family: PetMe64;
+	vertical-align: left;
+}
+
+
+
+.pNotFoundt1 {
+	width: 800;
+	height: 480;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	z-index: -1;
+	vertical-align: center;
+	background: #0000ff;
+}
+
+.pNotFoundt2 {
+	width: 760;
+	height: 440;
+	position: absolute;
+	left: 20px;
+	top: 20px;
+	z-index: 0;
+	vertical-align: center;
+	background: #f0e8ca;
+}
+
+	.blink {
+	position: absolute;
+	left: 20px;
+	top: 125px;
+	z-index: 0;
+
+	animation: blinker 1s ease infinite;
+	color: black;
+	}
+	@keyframes blinker {
+	50% {
+	opacity: 0;
+	}
+	}
+
+.pNotFoundt3 {
+	width: 760;
+	height: 440;
+	position: absolute;
+	left: 20px;
+	top: 20px;
+	z-index: 0;
+	vertical-align: center;
+	
+}
+
