@@ -69,7 +69,7 @@ Počet kernelů je 1–8 u U32 a 1–4 u U35, u U36 je to 0–8. Soubor mus�
 
 ===============================
 ### Kompilace v Arduino IDE
-===============================
+===============================  
 Složka Switcher obsahuje stejný program upravený tak, aby šel přeložit i v Arduino IDE 2.x.
 
 #### Co je ve složce
